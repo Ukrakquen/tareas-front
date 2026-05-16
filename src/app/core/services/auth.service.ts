@@ -11,7 +11,7 @@ import { LoginRequest } from '../../shared/models/login-request.model';
 })
 export class AuthService {
 
-  private readonly apiUrl = 'https://localhost:7166/api';
+  private readonly apiUrl = 'https://tareas-api-back-fah8g3bbb0fjb7fn.centralus-01.azurewebsites.net';
   private readonly platformId = inject(PLATFORM_ID);
 
   constructor(private http: HttpClient) {}
