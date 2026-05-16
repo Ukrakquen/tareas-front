@@ -11,7 +11,7 @@ import { TareaUpdate } from '../../shared/models/tarea-update.model';
 })
 export class TareaService {
 
-  private readonly apiUrl = 'https://localhost:7166/api';
+  private readonly apiUrl = 'https://tareas-api-back-fah8g3bbb0fjb7fn.centralus-01.azurewebsites.net';
 
   constructor(private http: HttpClient) {}
 
